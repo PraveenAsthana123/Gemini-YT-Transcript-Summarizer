@@ -1,40 +1,69 @@
-# Gemini YouTube Transcript Summarizer
+# Gemini-YT-Transcript-Summarizer
 
-Gemini YouTube Transcript Summarizer is a Python-based application that utilizes the YouTube Transcript API for transcript extraction and Google's Gemini Pro GenerativeAI for automatic summarization. This Streamlit app allows users to input YouTube video links and receive detailed summaries, enhancing accessibility and efficiency in accessing video content insights.
+> Purpose: NOT DOCUMENTED in package.json. Add a one-line description.
 
-## Features
+> Generated from the repository code on 2026-12-24. Facts only; items marked NOT DOCUMENTED / NOT RUN were not found or not executed.
 
-- Extracts transcripts from YouTube videos.
-- Summarizes transcripts into concise summaries using Google's Gemini Pro GenerativeAI.
-- Provides detailed notes with key insights and essential information.
-- User-friendly interface with easy input of YouTube video links.
+## At a glance
 
-## Screenshot
+| Item | Status |
+|---|---|
+| Pages found | 0 |
+| API routes found | 0 |
+| Database | none detected |
+| Local AI (Ollama) referenced in code | no |
+| Tests present | NO TESTS FOUND |
+| CI workflow | no |
+| Dockerfile | no |
+| Lockfile | NO LOCKFILE |
+| Install + build (this audit) | NOT RUN (no package.json) |
+| Tailwind in dependencies | no |
 
-![Gemini YouTube Transcript Summarizer](images/YTGeminiSummarizer.png)
+## Technology stack
 
-## Getting Started
 
-To run the application locally, follow these steps:
+Full table with runtime, CI and schema: [docs/TECH_STACK.md](docs/TECH_STACK.md).
 
-1. Clone this repository to your local machine.
-2. Install the required Python dependencies listed in `requirements.txt` using `pip install -r requirements.txt`.
-3. Set up your Google API key by creating a `.env` file in the root directory and adding your key:
-4. Run the Streamlit app by executing the command `streamlit run app.py` in your terminal.
-5. Access the Streamlit app in your web browser at `http://localhost:8501`.
+## Architecture
 
-## Dependencies
+Context and container views: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Role views (solution, enterprise, security, GRC, strategy): [docs/architecture/](docs/architecture/).
 
-- `youtube_transcript_api`: Library for fetching transcripts from YouTube videos.
-- `streamlit`: Framework for building interactive web applications with Python.
-- `google_generativeai`: Library for accessing Google's Gemini Pro GenerativeAI.
-- `python_dotenv`: Library for loading environment variables from `.env` files.
-- `pathlib`: Library for handling file paths in an object-oriented way.
+### Request flow
 
-## Contributing
+```mermaid
+flowchart LR
+  B[Browser] --> P[Next.js page] --> R[API route]
+```
 
-Contributions are welcome! Feel free to open an issue or submit a pull request with any improvements or bug fixes.
+More: [docs/FLOWCHARTS.md](docs/FLOWCHARTS.md) and [docs/SEQUENCE_DIAGRAMS.md](docs/SEQUENCE_DIAGRAMS.md).
+
+## Run it
+
+```bash
+npm install
+```
+
+Default URL: NOT DOCUMENTED (no -p in scripts)
+
+## Configuration
+
+No environment variables found in code.
+
+
+## Pages
+
+
+## API routes
+
+None found.
+
+## Known gaps
+
+- No tests found.
+- No lockfile: builds are not reproducible.
+- No CI workflow.
+- Security review, load test and accessibility audit: NOT RUN.
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+Private repository. No licence granted.
